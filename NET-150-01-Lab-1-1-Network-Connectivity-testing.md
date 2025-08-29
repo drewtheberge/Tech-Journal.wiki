@@ -1,3 +1,5 @@
+Record any useful information on the configuration of your VM
+
 Summary:
 
 ***
