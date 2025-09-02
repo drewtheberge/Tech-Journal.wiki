@@ -23,7 +23,7 @@ Overview (not instructions)
 * ping
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
-*
+* Besides not being able to do some of the lab, there have been no issues
 ***
 ## Questions and Answers:
 *
