@@ -48,5 +48,5 @@ A hop is the movement of a data packet from one network device (like a router) t
 * Besides not being able to do some of the lab, there have been no issues
 ***
 ## Questions and Answers:
-*
+* I don't have any questions or answers to the lab today
 ***
