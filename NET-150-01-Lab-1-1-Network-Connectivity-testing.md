@@ -15,16 +15,16 @@ Overview (not instructions)
 ***
 
 ## Summary:
-Part one:
+### Part one:
 For part one of the lab, I learned how to find my IP Configuration, and I also learned how to Ping my own IPv4 address and also website IPv4 addresses. In part one of the lab I also learned what and how to find my IPv4 Address and my computers default gateway. 
 
-Part two: 
+### Part two: 
 For part two, I learned the command tracert, which reports each router encountered between your workstation and the website url I enter. I learned what a  "hop" is. A hop occurs every time the packet is passed from one network device, like a router, to another. The number of hops can indicate the network distance. An example would be when I ran tracert for google, there were 17 hops. Then I learned what nslookup is. nslookup (Name Server Lookup) is a command-line tool used to query Domain Name System (DNS) servers to retrieve domain-related information, such as the IP address for a given domain name, or the domain name for a given IP address. With nslookup, I put website addresses in and figured out how many addresses those websites have.
 
 
 ***
 ## Any commands or instructions that I found useful and will need to use again in the future:
-Part one
+### Part one
 * ipconfig:
 Displays current network configuration information, such as IP addresses, subnet masks, and default gateways
 
@@ -33,7 +33,7 @@ Displays detailed information about all adapters, including the IP address, subn
 * ping:
 Tests network connectivity by sending small data packets to a specified IP address or hostname and waiting for a response
 
-Part two
+### Part two
 
 * tracert:
 Trace the path that data packets take from your computer to a specified destination
