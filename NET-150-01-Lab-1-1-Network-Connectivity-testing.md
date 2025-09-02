@@ -31,7 +31,9 @@ Displays current network configuration information, such as IP addresses, subnet
 Displays detailed information about all adapters, including the IP address, subnet mask, default gateway, DHCP server, and DNS servers
 * ping:
 Tests network connectivity by sending small data packets to a specified IP address or hostname and waiting for a response
+
 Part two
+
 * tracert
 * nslookup
 * 
