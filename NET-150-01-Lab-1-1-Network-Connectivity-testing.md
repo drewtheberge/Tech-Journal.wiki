@@ -34,7 +34,8 @@ Tests network connectivity by sending small data packets to a specified IP addre
 
 Part two
 
-* tracert
+* tracert:
+Trace the path that data packets take from your computer to a specified destination
 * nslookup:
 Used to querying the Domain Name System (DNS) to obtain domain name or IP address mapping or for any other specific DNS record
 * 
