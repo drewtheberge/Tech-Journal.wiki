@@ -15,7 +15,7 @@ Overview (not instructions)
 ***
 
 ## Summary:
-*
+For part one of the lab, I learned how to find my IP Configuration, and I also learned how to Ping my own IPv4 address and also website IPv4 addresses. In part one of the lab I also learned what and how to find my IPv4 Address and my computers default gateway. 
 ***
 ## Any commands or instructions that I found useful and will need to use again in the future:
 * ipconfig
