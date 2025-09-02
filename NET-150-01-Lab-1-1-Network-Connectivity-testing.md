@@ -10,7 +10,7 @@ Overview (not instructions)
 * Test network connectivity to the Internet by "pinging" a Google server
 
 ## Objective
-
+* Objectives: Test simple network connectivity using common command-line tools like ping, tracert, and nslookup.  Introduce concepts of IP addresses and hostnames.
 
 ***
 
