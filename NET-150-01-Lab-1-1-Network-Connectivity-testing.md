@@ -1,7 +1,7 @@
 ## Record any useful information on the configuration of your VM
 
 ## Lab Overview
-Network Discovery Lab Part 1
+Network Connectivity Testing Lab 
 
 Overview (not instructions)
 * Turn your firewall off so others can "ping" your system
