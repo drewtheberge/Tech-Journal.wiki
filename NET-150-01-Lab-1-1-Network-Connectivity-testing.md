@@ -18,7 +18,9 @@ Overview (not instructions)
 *
 ***
 ## Any commands or instructions that I found useful and will need to use again in the future:
-*
+* ipconfig
+* ipconfig/all
+* ping
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
 *
