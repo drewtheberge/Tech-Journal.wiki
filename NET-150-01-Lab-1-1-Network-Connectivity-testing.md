@@ -35,7 +35,8 @@ Tests network connectivity by sending small data packets to a specified IP addre
 Part two
 
 * tracert
-* nslookup
+* nslookup:
+Used to querying the Domain Name System (DNS) to obtain domain name or IP address mapping or for any other specific DNS record
 * 
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
