@@ -23,9 +23,18 @@ Part two:
 
 ***
 ## Any commands or instructions that I found useful and will need to use again in the future:
+Part one
 * ipconfig
+Displays current network configuration information, such as IP addresses, subnet masks, and default gateways
+
 * ipconfig/all
+Displays detailed information about all adapters, including the IP address, subnet mask, default gateway, DHCP server, and DNS servers
 * ping
+Tests network connectivity by sending small data packets to a specified IP address or hostname and waiting for a response
+Part two
+* tracert
+* nslookup
+* 
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
 * Besides not being able to do some of the lab, there have been no issues
