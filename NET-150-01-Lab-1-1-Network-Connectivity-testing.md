@@ -2,7 +2,9 @@
 
 ## Lab Overview
 Network Discovery Lab Part 1
-*Overview (not instructions)
+
+* Overview (not instructions)
+
 *Turn your firewall off so others can "ping" your system
 *Discover network information about your system using the command line tool ipconfig
 *Test network connectivity to other systems in our Local Network using the command ping
