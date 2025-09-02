@@ -8,6 +8,12 @@ Overview (not instructions)
 * Discover network information about your system using the command line tool ipconfig
 * Test network connectivity to other systems in our Local Network using the command ping
 * Test network connectivity to the Internet by "pinging" a Google server
+
+## Objective
+
+
+***
+
 ## Summary:
 *
 ***
