@@ -19,6 +19,7 @@ Part one:
 For part one of the lab, I learned how to find my IP Configuration, and I also learned how to Ping my own IPv4 address and also website IPv4 addresses. In part one of the lab I also learned what and how to find my IPv4 Address and my computers default gateway. 
 
 Part two: 
+For part two, I learned the command tracert, which reports each router encountered between your workstation and the website url I enter. I learned what a  "hop" is. A hop occurs every time the packet is passed from one network device, like a router, to another. The number of hops can indicate the network distance. An example would be when I ran tracert for google, there were 17 hops. Then I learned what nslookup is. nslookup (Name Server Lookup) is a command-line tool used to query Domain Name System (DNS) servers to retrieve domain-related information, such as the IP address for a given domain name, or the domain name for a given IP address. With nslookup, I put website addresses in and figured out how many addresses those websites have.
 
 
 ***
@@ -36,9 +37,12 @@ Part two
 
 * tracert:
 Trace the path that data packets take from your computer to a specified destination
+
 * nslookup:
 Used to querying the Domain Name System (DNS) to obtain domain name or IP address mapping or for any other specific DNS record
-* 
+
+* hop:
+A hop is the movement of a data packet from one network device (like a router) to the next on its journey from its source to its destination. Each time a packet reaches a router and is forwarded, it is considered a single hop. 
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
 * Besides not being able to do some of the lab, there have been no issues
