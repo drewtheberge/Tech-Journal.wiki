@@ -9,7 +9,9 @@ Overview (not instructions)
 ***
 
 ## Objective
-* 
+* Register for Cisco Network Academy account
+* Deploy network devices in Packet Tracer
+* Cable network devices together in Packet Tracer
 
 ***
 
