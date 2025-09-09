@@ -12,7 +12,8 @@ Overview (not instructions)
 ***
 
 ## Objective
-* 
+* Observe a simple capture - Ping the Default Gateway 
+* Observe a simple capture - Ping outside LAN IP addresses
 
 ***
 
