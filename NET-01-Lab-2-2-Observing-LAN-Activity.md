@@ -42,7 +42,7 @@ Analysis: Click on individual ICMP Request and Response packets to examine sourc
 * Remote vs Local Analysis: Compare MAC addressing patterns between local gateway pings and remote host pings to understand how traffic flows through your default gateway
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
-* 
+I struggled to find out where to find the mac address on wireshark but thankfully I figured it out eventually with the help of the people sitting next to me.
 ***
 ## Questions and Answers:
-* 
+* I do not have any questions. Thank you!
