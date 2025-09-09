@@ -28,7 +28,13 @@ Overview (not instructions)
 ***
 ## Any commands or instructions that I found useful and will need to use again in the future:
 ### Part one
-*
+* Network Discovery: Use "ipconfig /all" (Windows) or "ip route show" (Linux) to find your default gateway IP address.
+
+* Wireshark Workflow: Start capture on Ethernet interface, run your ping command, then stop capture immediately after ping completes.
+
+* Packet Filtering: Use "ICMP" in the Wireshark display filter to isolate ping traffic from other network activity.
+
+Analysis: Click on individual ICMP Request and Response packets to examine source/destination MAC addresses and understand Layer 2 vs Layer 3 addressing.
 ### Part two
 * 
 ***
