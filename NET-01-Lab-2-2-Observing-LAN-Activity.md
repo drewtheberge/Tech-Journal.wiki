@@ -19,7 +19,7 @@ Overview (not instructions)
 
 ## Summary:
 ### Part one:
-
+This lab used Wireshark to capture and analyze ping traffic to the default gateway. I identified the gateway IP using system commands, then captured the ping packets with Wireshark while pinging that address. The analysis focused on examining the ICMP request and response packets to record the MAC addresses and understand how your workstation communicates with the router at the hardware level.
 
 ### Part two: 
 
