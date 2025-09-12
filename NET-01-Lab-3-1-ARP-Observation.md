@@ -4,15 +4,18 @@
 Lab 3-1 ARP Observation
 
 Overview (not instructions)
-* A brief (one sentence) summary describing what you did in the lab.
-* Any commands or instructions that you found useful and will need to use again in the future.
-* Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-* Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+* Observe Address Resolution Protocol operations and draw conclusions on how Layer 2 (MAC) and Layer 3 (IP) addresses interoperate.
+
+## Goals:
+
+* Understand how ARP is used between hosts on a LAN
+* Recognize the basic flow of ARP
+* Identify the role of broadcasts with ARP
 
 ***
 
 ## Objective
-* Observe Address Resolution Protocol operations and draw conclusions on how Layer 2 (MAC) and Layer 3 (IP) addresses interoperate.
+* Capture and Analyze an ARP Request
 
 ***
 
