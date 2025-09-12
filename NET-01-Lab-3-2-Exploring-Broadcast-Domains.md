@@ -9,7 +9,9 @@ Overview (not instructions)
 ***
 
 ## Objective
-* 
+* Analyze Traffic to a Remote Network (different LAN)
+* Examine both sides of a ping
+* Capture both sides of the ping request
 
 ***
 
