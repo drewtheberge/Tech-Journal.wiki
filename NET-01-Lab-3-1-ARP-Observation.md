@@ -12,7 +12,7 @@ Overview (not instructions)
 ***
 
 ## Objective
-* 
+* Capture and Analyze an ARP Request
 
 ***
 
