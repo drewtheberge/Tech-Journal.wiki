@@ -4,10 +4,14 @@
 Lab 3-2 Exploring Broadcast Domains
 
 Overview (not instructions)
-* A brief (one sentence) summary describing what you did in the lab.
-* Any commands or instructions that you found useful and will need to use again in the future.
-* Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-* Labs will also contain specific items to include or questions to answer within your tech journal. (For this lab, you'll find them at the very end of this document.)
+* Understand broadcast domains on a layer 2 LAN
+
+## Goals:
+
+* Observe and explain the importance of ARP and layer 2 broadcasts
+* Understand the limitations of layer 2 LANs 
+* Introduce the need for "routing" to connect LANs
+* Observe the impact on layer 2 headers (MAC Addresses) as packets cross from one LAN to another
 
 ***
 
