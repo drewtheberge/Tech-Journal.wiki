@@ -26,7 +26,6 @@ Overview (not instructions)
 ### Part one
 *
 
-* 
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
 * 
