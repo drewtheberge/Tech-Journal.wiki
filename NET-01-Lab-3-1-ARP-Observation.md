@@ -12,7 +12,7 @@ Overview (not instructions)
 ***
 
 ## Objective
-* Capture and Analyze an ARP Request
+* Observe Address Resolution Protocol operations and draw conclusions on how Layer 2 (MAC) and Layer 3 (IP) addresses interoperate.
 
 ***
 
