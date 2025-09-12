@@ -20,9 +20,6 @@ Overview (not instructions)
 ### Part one:
 
 
-### Part two: 
-
-
 
 ***
 ## Any commands or instructions that I found useful and will need to use again in the future:
