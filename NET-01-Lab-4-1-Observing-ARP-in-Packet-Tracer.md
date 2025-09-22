@@ -1,7 +1,7 @@
 ## Record any useful information on the configuration of your VM
 
 ## Lab Overview
-Lab 4 1 Observing ARP in Packet Tracer
+Lab 4-1 Observing ARP in Packet Tracer
 
 Overview (not instructions)
 * 
