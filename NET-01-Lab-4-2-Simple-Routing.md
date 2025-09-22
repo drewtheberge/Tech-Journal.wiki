@@ -1,7 +1,7 @@
 ## Record any useful information on the configuration of your VM
 
 ## Lab Overview
-Lab 4-2 Simple Routing Lab
+Lab 4-2 Simple Routing 
 
 Overview (not instructions)
 * 
