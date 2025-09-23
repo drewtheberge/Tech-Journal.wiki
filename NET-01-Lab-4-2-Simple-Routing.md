@@ -4,12 +4,13 @@
 Lab 4-2 Simple Routing 
 
 Overview (not instructions)
-* 
+* Observe the Layer 2 header changes as a packet crosses a router
+* Recognize the role of the default gateway
 
 ***
 
 ## Objective
-* 
+* Configure and observe a simple routed network
 
 ***
 
