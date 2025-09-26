@@ -4,12 +4,13 @@
 Lab 4-3 Simple 2-Network Packet Tracer
 
 Overview (not instructions)
-* 
+* Observe the role of the router
+* Identify the impact of each networks as it's own Broadcast Domain
 
 ***
 
 ## Objective
-* 
+* Build and observe a Simple Network with 2 Networks
 
 ***
 
