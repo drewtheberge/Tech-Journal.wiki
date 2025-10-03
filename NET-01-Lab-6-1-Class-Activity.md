@@ -1,15 +1,11 @@
 ## Record any useful information on the configuration of your VM
 
 ## Lab Overview
-Lab 5
-
-Overview (not instructions)
-* 
-
+Lab 6-1 Class Activity
 ***
 
 ## Objective
-* 
+* Using your PC.  Determine your IP address and Subnet Mask
 
 ***
 
@@ -17,16 +13,11 @@ Overview (not instructions)
 ### Part one:
 
 
-### Part two: 
-
-
-
 ***
 ## Any commands or instructions that I found useful and will need to use again in the future:
 ### Part one
-*
-### Part two
 * 
+
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
 * 
