@@ -18,7 +18,11 @@
 ***
 
 ## Topic I'm choosing:
-* 
+* Intrusion Detection Systems
+* Also talk about the protection system that works with an IDS
+
+## Details to remember
+* Go into detail about the protection side of the IDS, not only the detection aspect
 
 ***
 ## Any commands or instructions that I found useful and will need to use again in the future:
