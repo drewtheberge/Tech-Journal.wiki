@@ -18,8 +18,8 @@
 ***
 
 ## Topic I'm choosing:
-* Intrusion Detection Systems
-* Also talk about the protection system that works with an IDS
+### Intrusion Detection Systems
+
 
 ## Details to remember
 * Go into detail about the protection side of the IDS, not only the detection aspect
