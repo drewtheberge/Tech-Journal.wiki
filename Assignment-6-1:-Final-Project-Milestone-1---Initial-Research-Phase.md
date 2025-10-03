@@ -20,7 +20,7 @@
 ## Topic I'm choosing:
 ### Intrusion Detection Systems
 
-
+***
 ## Details to remember
 * Go into detail about the protection side of the IDS, not only the detection aspect
 
@@ -28,10 +28,11 @@
 ## Any commands or instructions that I found useful and will need to use again in the future:
 ### Part one
 *
+***
+## Sources:
+*
 
 ***
 ## Any problems I ran into during the project research, and what troubleshooting steps I took to fix them:
 * 
 ***
-## Sources:
-*
