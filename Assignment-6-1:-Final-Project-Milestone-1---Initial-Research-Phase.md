@@ -36,8 +36,13 @@ An Intrusion Detection System (IDS) is a key element of network security and com
 ## Core Essence of Intrusion Protection Systems
 
 ***
-## Sources:
-*
+## Sources for IDS:
+* IBM - "What is an Intrusion Detection System (IDS)?" (2025)
+https://www.ibm.com/think/topics/intrusion-detection-system
+
+
+## Sources for IPS:
+* 
 
 ***
 ## Any problems I ran into during the project research, and what troubleshooting steps I took to fix them:
