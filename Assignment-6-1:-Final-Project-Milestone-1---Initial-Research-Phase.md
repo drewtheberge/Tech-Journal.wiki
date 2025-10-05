@@ -25,8 +25,16 @@
 * Go into detail about the protection side of the IDS, not only the detection aspect
 
 ***
-## Any commands or instructions that I found useful and will need to use again in the future:
-*
+## Identified Topics
+* Intrusion Detection Systems
+* Intrusion Protection Systems
+***
+
+## Core Essence of Intrusion Detection Systems
+
+
+## Core Essence of Intrusion Protection Systems
+
 ***
 ## Sources:
 *
