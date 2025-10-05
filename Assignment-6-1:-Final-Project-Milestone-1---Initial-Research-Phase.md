@@ -54,7 +54,3 @@ https://www.fortinet.com/resources/cyberglossary/what-is-an-ips
 
 ## Why do I want to spend my time on IDS and IPS?
 I believe that it will help me better understand Cyber Security and the different aspects and fields of it. I feel like, compared to other people, I don't know as much as everyone else, and as worrisome as it is, this project will definitely be a step in the right direction for a better understanding of this field. The detection and prevention seem really interesting, and I would like to learn more about them.
-
-## Any problems I ran into during the project research, and what troubleshooting steps I took to fix them:
-* 
-***
