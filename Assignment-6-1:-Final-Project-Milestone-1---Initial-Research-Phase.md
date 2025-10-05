@@ -51,6 +51,10 @@ https://www.ibm.com/think/topics/intrusion-prevention-system
 https://www.fortinet.com/resources/cyberglossary/what-is-an-ips
 
 ***
+
+## Why do I want to write about these topics?
+
+
 ## Any problems I ran into during the project research, and what troubleshooting steps I took to fix them:
 * 
 ***
