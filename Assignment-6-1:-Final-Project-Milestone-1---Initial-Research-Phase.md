@@ -33,7 +33,7 @@
 ## Core Essence of Intrusion Detection Systems
 An Intrusion Detection System (IDS) is a key element of network security and computer security architecture that detects, analyzes, and suggests intent for any suspicious activity or violation of policy. With the IDS as a pattern detection and analysis system, it is always on the lookout for anomalous or pre-determined patterns that signal wrongdoing. Therefore, the most important aspect of an IDS is the ability to "see" security incidents that otherwise may not be seen. For example, it interprets traffic, system feeds, and logs to understand whether something out of the ordinary may be occurring, such as an attack, unauthorized access, or data exfiltration attempts over time. By operating by a standard pattern and comparing patterns to this baseline and incorporating known attacks or access methods, it represents an active approach instead of a passive one, where acknowledgement of security events occurs. Thus, the essential interpretive function of an IDS provides knowledge to relevant personnel about when, where, and how often security incidents occurred. However, this is critical knowledge to have in incident response, since without proper detection, many such acts could go undetected, and circumstances could be worse. This is why the value of an IDS is not just in detection but also in the ability to determine what occurred so that incident response teams can take proper forensic awareness of attacks that provide context for reduction efforts and protective measures created to deter similar attacks in the future.
 
-## Core Essence of Intrusion Protection Systems
+## Core Essence of Intrusion Prevention Systems
 
 ***
 ## Sources for IDS:
