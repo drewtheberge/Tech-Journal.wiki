@@ -39,7 +39,8 @@ An Intrusion Detection System (IDS) is a key element of network security and com
 ## Sources for IDS:
 * IBM - "What is an Intrusion Detection System (IDS)?" (2025)
 https://www.ibm.com/think/topics/intrusion-detection-system
-
+* Fortinet - "What is Intrusion Detection Systems (IDS)? How does it Work?"
+https://www.fortinet.com/resources/cyberglossary/intrusion-detection-system
 
 ## Sources for IPS:
 * 
