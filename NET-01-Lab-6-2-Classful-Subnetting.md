@@ -32,7 +32,7 @@ This lab involved building a three-network topology from scratch using classful 
 
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
-* Did not run into any big problems. Followed along with the video and it helped a lot.
+* When I was connecting the Serial DCE wire, It was not working at first and I had to change the serial 0/1/0 to fix it. Was not a hard fix. 
 ***
 ## Questions and Answers:
 * I don't have any questions.
