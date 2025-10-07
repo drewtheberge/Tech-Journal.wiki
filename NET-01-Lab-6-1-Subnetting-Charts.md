@@ -1,7 +1,7 @@
 ## Record any useful information on the configuration of your VM
 
 ## Lab Overview
-Lab 6
+Lab 6-1 Subnetting Charts
 
 Overview (not instructions)
 * 
