@@ -1,5 +1,5 @@
 # Final Project Milestone 2
-## Outline
+# Outline
 ***
 
 ## Objective
