@@ -2,14 +2,10 @@
 
 ## Lab Overview
 Lab 7-1 VLSM Deliverable 1
-
-Overview (not instructions)
-* 
-
 ***
 
 ## Objective
-* 
+* Complete the following table review lecture slides and charts
 
 ***
 
@@ -17,16 +13,10 @@ Overview (not instructions)
 ### Part one:
 
 
-### Part two: 
-
-
-
 ***
 ## Any commands or instructions that I found useful and will need to use again in the future:
 ### Part one
 *
-### Part two
-* 
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
 * 
