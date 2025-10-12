@@ -339,5 +339,5 @@ Call to action: Implementing comprehensive intrusion detection AND prevention fo
 
 References to Use:
 
-Review and synthesize key sources used throughout paper
+Review sources used throughout paper
 Final emphasis on integrated approach from primary academic sources
