@@ -37,7 +37,7 @@ This VLSM (Variable Length Subnet Masking) lab involved designing and building a
 
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
-* 
+* No problems
 ***
 ## Questions and Answers:
 * I don't have any questions
