@@ -1,7 +1,7 @@
 ## Record any useful information on the configuration of your VM
 
 ## Lab Overview
-Lab 5
+Packet Tracer: Static Routing
 
 Overview (not instructions)
 * 
