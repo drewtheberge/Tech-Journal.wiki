@@ -31,7 +31,7 @@ This lab explored static routing by configuring routes on three routers to enabl
 
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
-* 
+* I didn't run into any problems. Closest thing that happened was when I pinged to make sure everything worked, it failed on the first try and I got freaked out, but I remembered sometimes you have to do it twice and it worked.
 ***
 ## Questions and Answers:
-* 
+* No questions
