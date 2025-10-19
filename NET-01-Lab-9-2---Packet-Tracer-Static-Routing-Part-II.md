@@ -32,7 +32,7 @@ This lab involved designing a complete VLSM subnetting scheme for a small busine
 
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
-* 
+* I didn't run into any problems!
 ***
 ## Questions and Answers:
-* 
+* I have no questions
