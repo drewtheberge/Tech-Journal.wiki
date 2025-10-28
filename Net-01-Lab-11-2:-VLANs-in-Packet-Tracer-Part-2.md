@@ -1,7 +1,7 @@
 ## Record any useful information on the configuration of your VM
 
 ## Lab Overview
-Lab 7-1 VLSM Deliverable 1
+Lab 11-2: VLANs in Packet Tracer Part 2
 
 Overview (not instructions)
 * 
