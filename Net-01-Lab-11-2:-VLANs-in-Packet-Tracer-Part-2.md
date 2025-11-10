@@ -32,7 +32,7 @@ This lab implemented Router-on-a-Stick configuration to enable inter-VLAN routin
 * Inter-VLAN Testing: Verified cross-VLAN communication by pinging between devices on different VLANs (ENG-PC1 to ACT-PC3)
 ***
 ## Any problems I ran into during the lab, and what troubleshooting steps I took to fix them:
-* 
+* Lots of problems. My lab just wouldn't work, so I gave up and moved to the next assignment. Part one was more important.
 ***
 ## Questions and Answers:
-* 
+* No questions
