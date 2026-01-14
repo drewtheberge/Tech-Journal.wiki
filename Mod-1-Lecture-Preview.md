@@ -33,5 +33,5 @@
 - Questions for office hours
 
 ### Resources
-- [https://drive.google.com/file/d/1mo6bnjs-mFx5niHt3UAl6-nD7JVN0ahp/view](url)
+- https://drive.google.com/file/d/1mo6bnjs-mFx5niHt3UAl6-nD7JVN0ahp/view(url)
 
