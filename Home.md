@@ -9,9 +9,5 @@
 ***
 ## NET-215-01 Course Journal
 * [[NET-215-01]]
-# Topics
 
-* [[Random Category Placeholder]]
-
-***
 
