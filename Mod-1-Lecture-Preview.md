@@ -13,6 +13,7 @@
 - ROI = Return on Investment
 - ROI=(reduction in risk '$' - cost of control)/cost of control
 
+- On average, a breach in the U.S. costs over 10 million dollars
 
 **[Another Concept]**
 - Definition/explanation
