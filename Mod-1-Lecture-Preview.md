@@ -11,7 +11,7 @@
 
 ### ROI Formula
 - ROI = Return on Investment
-- ROI=(reduction in risk '$' - cost of control/cost of control
+- ROI=(reduction in risk '$' - cost of control)/cost of control
 
 
 **[Another Concept]**
