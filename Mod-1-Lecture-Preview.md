@@ -10,6 +10,7 @@
 - Emerging Technologies
 
 ### ROI Formula
+- ROI = Return on Investment
 - ROI=(reduction in risk '$' - cost of control/cost of control
 
 
