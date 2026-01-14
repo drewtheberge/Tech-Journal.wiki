@@ -7,7 +7,8 @@
 ## SEC-250-01 Course Journal
 * [[SEC-250-01]]
 ***
-
+## NET-215-01 Course Journal
+* [[NET-215-01]]
 # Topics
 
 * [[Random Category Placeholder]]
