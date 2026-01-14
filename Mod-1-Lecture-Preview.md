@@ -8,17 +8,13 @@
 - Software Vulnerabilities
 - Social Engineering
 - Emerging Technologies
-
+***
 ### ROI Formula
 - ROI = Return on Investment
 - ROI=(reduction in risk '$' - cost of control)/cost of control
-
-- On average, a breach in the U.S. costs over 10 million dollars
-
-**[Another Concept]**
-- Definition/explanation
-- Related tools or techniques
-
+***
+## On average, a breach in the U.S. costs over 10 million dollars
+***
 ### Labs/Hands-On Work
 **Lab [#]: [Lab Name]**
 - Objective: 
@@ -26,14 +22,14 @@
 - Key steps:
 - Results/findings:
 - Issues encountered:
-
+***
 ### Commands/Tools
 *
-
+***
 ### Questions/Follow-Up
 - Things I need to review
 - Questions for office hours
-
+***
 ### Resources
 - https://drive.google.com/file/d/1mo6bnjs-mFx5niHt3UAl6-nD7JVN0ahp/view
 
