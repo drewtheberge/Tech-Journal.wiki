@@ -2,16 +2,16 @@
 
 ## Week [#] - [Date Range]
 
-### Topics Covered
-- Topic 1
-- Topic 2
-- Topic 3
+### Recent Security Events
+- Data Breaches
+- Malware
+- Software Vulnerabilities
+- Social Engineering
+- Emerging Technologies
 
-### Key Concepts
-**[Concept Name]**
-- Definition/explanation
-- Why it matters
-- Real-world application
+### ROI Formula
+- [ROI=(reduction in risk '$' - cost of control / cost of control
+
 
 **[Another Concept]**
 - Definition/explanation
