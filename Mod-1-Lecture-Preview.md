@@ -20,11 +20,10 @@
 - How much do they want to spend on Cybersecurity?
 - What kinds of assets are they trying to protect?
 - You need things like firewalls, antivirus software, encryption, authentication control, etc...
-- Results/findings:
-- Issues encountered:
 ***
-### Commands/Tools
-*
+### Things to live by
+- limit access to only those who need it(principle of least privilege)
+- Transform data so it is only readable by those who need it
 ***
 ### Questions/Follow-Up
 - Things I need to review
