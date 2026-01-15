@@ -25,10 +25,6 @@
 - limit access to only those who need it(principle of least privilege)
 - Transform data so it is only readable by those who need it
 ***
-### Questions/Follow-Up
-- Things I need to review
-- Questions for office hours
-***
 ### Resources
 - https://drive.google.com/file/d/1mo6bnjs-mFx5niHt3UAl6-nD7JVN0ahp/view
 
