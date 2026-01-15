@@ -1,6 +1,6 @@
 # SEC 250-01 - [Course Name]
 
-## Week 1 - 1/12-1/16
+## Week 1 - 1/12-1/15
 
 ### Recent Security Events
 - Data Breaches
