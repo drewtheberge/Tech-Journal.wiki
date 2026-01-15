@@ -15,11 +15,11 @@
 ***
 ## On average, a breach in the U.S. costs over 10 million dollars
 ***
-### Labs/Hands-On Work
-**Lab [#]: [Lab Name]**
-- Objective: 
-- Tools used:
-- Key steps:
+### Every company does Cybersecurity a little differently
+**This is determined by the needs of the company**
+- How much do they want to spend on Cybersecurity?
+- What kinds of assets are they trying to protect?
+- You need things like firewalls, antivirus software, encryption, authentication control, etc...
 - Results/findings:
 - Issues encountered:
 ***
