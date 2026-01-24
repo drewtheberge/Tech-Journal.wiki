@@ -1,6 +1,6 @@
 # SEC 250-01 - [Course Name]
 
-## Week 2 - 1/19-1/22
+## Week 3 - 1/26-1/29
 
 ### Recent Security Events
 - 
