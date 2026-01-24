@@ -1,4 +1,4 @@
-# SEC 250-01 - [Course Name]
+# SEC 250-01 
 
 ## Week 3 - 1/26-1/29
 
