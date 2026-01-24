@@ -1,4 +1,4 @@
-# SEC 250-01 - [Course Name]
+# SEC 250-01 
 
 ## Week 2 - 1/19-1/22
 
