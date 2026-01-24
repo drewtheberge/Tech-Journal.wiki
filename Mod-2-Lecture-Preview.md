@@ -2,26 +2,27 @@
 
 ## Week 2 - 1/19-1/22
 
-### Recent Security Events
-- 
+### What is Information Security
+- It refers to the process and methodologies that are designed to protect sensitive information or data from unauthorized access, use, and misuse, disclosure, modification, destruction, or disruption.
 
 
 ***
-### ROI Formula
-- 
+### CIA Triad
+- Confidentiality
+- Integrity
+- Availability
 
 
 ***
-## On average, a breach in the U.S. costs over 10 million dollars
-***
-### Every company does Cybersecurity a little differently
-**This is determined by the needs of the company**
-- 
-
-
-***
-### Things to live by
-- 
+# Objective of InfoSec
+## What is the purpose of Information Security?
+### What are we trying to protect?
+# The objective of InfoSec is to protect:
+- Information
+- People
+- Systems
+- Hardware that stores, transmits, and processes data
+- Resources
 ***
 ### Resources
-- https://drive.google.com/file/d/1mo6bnjs-mFx5niHt3UAl6-nD7JVN0ahp/view
+- https://drive.google.com/file/d/1HrZHfDr09OJtpvOMcNuXMmLI1KNEJvs2/view
