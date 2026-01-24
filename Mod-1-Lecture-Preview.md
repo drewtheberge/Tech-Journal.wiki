@@ -1,4 +1,4 @@
-# SEC 250-01 - [Course Name]
+# SEC 250-01 
 
 ## Week 1 - 1/12-1/15
 
