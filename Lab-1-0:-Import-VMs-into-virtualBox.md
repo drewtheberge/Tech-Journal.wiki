@@ -1,6 +1,6 @@
 # NET 215-01 Tech Journal
 
-## Week 1 - [January 14 & 17, 2025]
+## Week 1 - [January 14 & 17, 2026]
 
 ### Topics Covered
 - Import Kali virtual machine into VirtualBox
