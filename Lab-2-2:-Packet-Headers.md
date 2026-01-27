@@ -2,7 +2,7 @@
 
 ## NET 215-01 Tech Journal
 
-## Week 2 - [January 21 & 24, 2025]
+## Week 2 - [January 27 & 30, 2026]
 
 ### Topics Covered
 
