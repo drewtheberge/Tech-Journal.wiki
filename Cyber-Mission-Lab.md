@@ -3,14 +3,14 @@
 ## b. Deliverable 1: Respond to each of the following questions.
 * How did your design choices improve system resilience?
 
-
+I can't completely recall exactly how my design choices improved the system resilience, however I tried to combine the fast choices with the long ones. I didn't do many mediums. 
 
 * What tradeoffs occurred between security strength, cost, and usability?
 
-
+The tradeoffs that I visibly noticed would be that costs would be through the roof, however security would be at its best. When costs were down, security was as well. That was the most noticeable. 
 
 * Record any successful or attempted breaches.
-
+There were no breaches
 
 
 ***
@@ -19,14 +19,15 @@
 ## b. Deliverable 2: Respond to each of the following questions.
 * What indicators helped you spot intrusions?
 
-
+The time of access, names of the users, and what they were doing.
 
 * How effective were your detection and response strategies?
 
-
+Very effective.
 
 Did you face false positives or negatives? What was their impact on usability?
 
+I did face some false positives. The false positives made me change how I processed the prompts given to me.
 
 ***
 # 3. Analyze (Game 03)
