@@ -35,15 +35,15 @@ I did face some false positives. The false positives made me change how I proces
 ## b. Deliverable 3: Respond to each of the following questions.
 * Which techniques were most helpful in decrypting or understanding messages?
 
-
+Flagging the correct words. 
 
 * What challenges did you face in extracting actionable intel?
 
-
+I struggled with the decryption.
 
 * How did time constraints or complexity affect your decisions?
 
-
+It affected my decision a lot because at times I didn't know what to do in a fast moment but then I figured it out.
 
 ***
 # 4. Strike (Game 04)
@@ -51,14 +51,15 @@ I did face some false positives. The false positives made me change how I proces
 ## b. Deliverable 4: Respond to each of the following questions.
 * What investigative strategies helped locate the threat?
 
-
+Knowing how to look through the binary code correctly.
 
 * Did you rely on pattern recognition, source analysis, or another method?
 
-
+I relied on the pattern recognition.
 
 * How did urgency affect your approach?
 
+The urgency made me work faster, often rushing and getting the wrong numbers. I was able to recover and finish it correctly.
 
 ***
 # 5. Ultimate Challenge
@@ -66,12 +67,12 @@ I did face some false positives. The false positives made me change how I proces
 ## b. Deliverable 5: Respond to each of the following questions.
 * How did you integrate knowledge and tactics from Protect, Defend, Analyze, and Strike?
 
-
+You have to be able to apply what you learned to the tasks. Memory and working fast.
 
 * What was the most challenging aspect of this combined mission?
 
-
+Having to balance all these different tasks is really tough. You have to constantly be switching between different tools and strategies. 
 
 * How would you improve your strategy if you could replay?
 
-
+I would try to keep the risk as low as possible. I would rather the cost be up than the risk.
