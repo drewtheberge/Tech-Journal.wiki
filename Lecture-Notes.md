@@ -7,3 +7,7 @@
 # [[Mod 4 Lecture Preview]]
 ***
 # [[Mod 5 Lecture Preview]]
+***
+# [[Mod 6 Lecture Preview]]
+***
+# [[Mod 7 Lecture Preview]]
