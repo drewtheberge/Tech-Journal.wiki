@@ -2,8 +2,18 @@
 
 ## Week 5 - 2/16-2/19
 
-### 
-- 
+### Malware Attack Types
+- Virus
+- BotNet
+- Rootkit
+- Trojan
+- Adware
+- Ransomware
+- Advanced Persistent Threat
+- Spyware
+- Keylogger
+- Worm
+- Fileless Malware
 
 
 ***
