@@ -169,43 +169,9 @@ sudo ausearch -k socket-connect -i | grep 8001
 
 ---
 
-## Reflection Questions
+## Backdoor lab work
 
-**Q1: How did nc -lvp 8001 and nc X.X.X.X 8001 produce an interactive shell? Which side executes the shell?**
-
-When Bob runs `nc -lvp 8001`, netcat opens a TCP listener on port 8001. When Eve connects with `nc X.X.X.X 8001`, a raw TCP tunnel is established between the two machines. In the plain chat version (Part 3), neither side executes a shell - it's just a raw data pipe. However in Part 4 when Bob adds `-e /bin/bash`, **Bob's machine** is the one executing the shell process. The `-e` flag tells netcat to pipe the stdin/stdout of /bin/bash over the network connection. So Eve's keystrokes are sent to Bob's bash, and bash's output is sent back to Eve's terminal - giving Eve full interactive control over a shell running on Bob's system.
-
-**Q2: What is the difference between nc -lvp 8001 and nc -lvp 8001 -e /bin/bash? Why does -e change the attacker's capabilities?**
-
-Without `-e`, netcat is just a data pipe - anything typed on one end appears on the other end as plain text, like a simple chat. With `-e /bin/bash`, netcat spawns a bash shell and connects its input/output to the network socket. This fundamentally changes the attacker's capabilities because Eve is no longer just exchanging text - she is executing real commands on Bob's system. She can read files, create files, check network configurations, install software, and potentially escalate privileges. The `-e` flag is what transforms a simple connection into a fully functional remote shell.
-
-**Q3: Why does sending plain text demonstrate persistence of command execution, and where is the file stored?**
-
-When Eve runs `echo "password is 1337" > FakeEvidenceHere.txt`, she is executing a real command on Bob's machine through the shell. The file is written to Bob's filesystem - specifically in whatever directory the shell was launched from (typically Bob's home directory). This demonstrates persistence of command execution because the file stays on the system even after the netcat session ends. The data was exfiltrated or planted and now exists independently of the connection. An attacker could use this same technique to drop malware, create new user accounts, or modify system files that outlast the original session.
-
-**Q4: How might an attacker escalate from this simple shell to long-term control?**
-
-* **Persistence via cron jobs**: The attacker could add a cron job (`crontab -e`) that re-establishes a netcat connection every few minutes, ensuring access even after reboots or session drops
-* **Privilege escalation**: The attacker could search for SUID binaries (`find / -perm -4000`), exploit sudo misconfigurations, or use kernel exploits to gain root access
-* **SSH key injection**: With shell access, the attacker could add their own public SSH key to `~/.ssh/authorized_keys`, giving them permanent passwordless SSH access
-* **Installing a rootkit**: With root access, the attacker could install a rootkit that hides processes, files, and network connections from the system administrator
-* **Creating a backdoor user**: The attacker could add a new user account (`useradd`) with sudo privileges that survives password changes on the original account
-
-**Q5: What specific information does the audit log capture? Identify 4 key fields.**
-
-* **Timestamp (time field)**: Records exactly when the bash execution occurred - invaluable for timeline reconstruction and correlating with other events on the network
-* **UID/User**: Records which user account executed bash - helps identify if a legitimate user or a compromised account triggered the event
-* **PID (Process ID)**: The unique process ID of the bash instance - allows analysts to correlate this event with other system calls made by the same process
-* **PPID (Parent Process ID)**: The ID of the process that spawned bash - this is critical because in a netcat attack the parent process would be nc rather than a normal shell or login process, which immediately flags suspicious behavior
-* **Command/exe path**: The full path of the executed binary - confirms the exact binary that was run and can detect if a fake "bash" binary was used instead of the legitimate one
-
-**Q6: Would your current rules detect netcat on port 443? How could you make rules more flexible?**
-
-Yes - the current audit rules **would still detect** the activity even if port 443 was used, because the rules are based on system calls (execve, bind, connect) rather than specific port numbers. The `grep 8001` in the ausearch command is just filtering the output for display - the events are still logged regardless of port. However if the attacker renamed their shell binary to something other than `/usr/bin/bash` (e.g. used `/usr/bin/sh` or a custom binary), the bash-from-nc rule would miss it. To make rules more flexible you could:
-* Add additional rules for other shell binaries (`/bin/sh`, `/usr/bin/zsh`, `/usr/bin/python3`)
-* Remove the port-specific grep filter and review all bind/connect events
-* Add rules monitoring specific directories for new file creation
-* Use `-F path` to monitor the entire `/bin` and `/usr/bin` directories for executions
+* Q1: 
 
 ---
 
