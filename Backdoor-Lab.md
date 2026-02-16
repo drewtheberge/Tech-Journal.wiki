@@ -1,6 +1,6 @@
 # Backdoor Lab: Netcat & APT Persistence
 
-## NET 215-01 Tech Journal
+## NET 250-01 Tech Journal
 
 ## [February 16, 2026]
 
