@@ -171,9 +171,42 @@ sudo ausearch -k socket-connect -i | grep 8001
 
 ## Backdoor lab work
 
-* Q1: 
+* Deliverable 1: 
+<img width="452" height="371" alt="{154B6FAA-D8AF-44EE-B9EF-11B8AD0C72FB}" src="https://github.com/user-attachments/assets/32ce2969-5cde-461a-bad4-8a40f6b39487" />
 
----
+***
+
+* Deliverable 2: 
+Eve: 
+<img width="885" height="540" alt="{F336FA67-6098-499B-949D-247000C961E4}" src="https://github.com/user-attachments/assets/411700e7-a46f-4950-905a-c86568e2d6b8" />
+Bob: I can't paste the screenshot here but drew z will have it 
+
+***
+
+* Deliverable 3: 
+Eve:
+<img width="447" height="74" alt="{5507F26C-FF7C-4871-83A0-7A89D7466BEB}" src="https://github.com/user-attachments/assets/577883a8-954f-4f8b-bf3c-c41c0f71af4d" />
+
+***
+
+* Deliverable 4:
+Eve:
+<img width="422" height="246" alt="{31FE7A80-0C2C-4141-9063-3D9860E941E1}" src="https://github.com/user-attachments/assets/c153d253-9423-4529-82c9-0dc8073cff9a" />
+
+***
+
+* Deliverable 5:
+Eve: 
+<img width="460" height="287" alt="{3EC79DBC-42C1-4A36-9564-4C86EC9BDCFB}" src="https://github.com/user-attachments/assets/95667a3b-af76-494c-816a-412b1f570cac" />
+
+***
+
+* Did not have time to switch roles. We understood both sides.
+
+***
+
+* Deliverable 10:
+
 
 ## Notes & Questions
 
