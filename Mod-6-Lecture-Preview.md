@@ -14,15 +14,8 @@
 
 
 ***
-## 
-***
-### 
-- 
-
-
-***
-### 
-- 
+###
+-
 ***
 ### Resources
 - https://drive.google.com/file/d/1Yd80QtEXOdXkyAfU7F-w9iRMLxUTggLE/view
