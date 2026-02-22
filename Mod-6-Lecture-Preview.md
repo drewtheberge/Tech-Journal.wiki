@@ -7,7 +7,9 @@
 
 
 ***
-###
+### Vocab words to remember
+- Transposition
+- Substitution
 - 
 
 
