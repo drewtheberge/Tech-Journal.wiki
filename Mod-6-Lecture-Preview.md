@@ -2,7 +2,7 @@
 
 ## Week 6 - 2/23-2/26
 
-### The Basics
+### What is Cryptology?
 - Cryptology is the process of converting plain readable text (plaintext) into a secret unreadable text, called ciphertext
 
 
