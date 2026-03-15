@@ -18,7 +18,9 @@
 
 
 ***
-## 
+## Types of VPN
+- Remote Access VPN (Host-to-Site)
+- Site-to-Site (Intranet and Extranet)
 ***
 ### 
 - 
