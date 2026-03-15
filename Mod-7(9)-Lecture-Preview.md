@@ -9,8 +9,12 @@
 
 
 ***
-###
-- 
+### VPN Advantages
+- Cost Savings
+- Secure Remote Access
+- Seamless Integration
+- Extranet Connections
+- Low Maintenance
 
 
 ***
