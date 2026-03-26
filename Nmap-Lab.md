@@ -4,7 +4,9 @@ This lab is to help get you used to using the programs NMap/ZenMap and netcat fo
 # Deliverables of the Lab
 
 ## Deliverable 1
--
+- 
+<img width="718" height="739" alt="{D862BFCF-42E6-4B73-946B-89046FA4D065}" src="https://github.com/user-attachments/assets/80727880-233c-4834-a124-ab8cb0a88c0d" />
+
 ***
 ## Deliverable 2
 -
