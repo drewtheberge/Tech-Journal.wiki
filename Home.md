@@ -9,5 +9,8 @@
 ***
 ## NET-215-01 Course Journal
 * [[NET-215-01]]
+***
+## SYS-255-02 Course Journal
+* [[SYS-255-02]]
 
 
