@@ -26,7 +26,7 @@ and configure name resolution between fw01, ad01, and wks01.
   join the domain — then joined it to drew.local and confirmed by logging in
   with the domain account (not the local one).
 
-## Tech Terms Worth Digging Into
+## Useful Tech Terms
 
 **Forward vs. reverse DNS lookup** — forward resolves a hostname to an IP
 (what most people think of as "DNS"); reverse does the opposite, resolving an
