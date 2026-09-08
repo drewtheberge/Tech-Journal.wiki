@@ -58,5 +58,5 @@ internet name resolution.
 
 ## Reflection
 This lab made clear how much of "the network working" is really "DNS
-working" — routing was already fine from Lab 01, but nothing resolved by
+working." Routing was already fine from Lab 01, but nothing resolved by
 name until the DNS records and forwarding chain were explicitly built out.
