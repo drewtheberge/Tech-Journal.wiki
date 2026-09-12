@@ -21,7 +21,7 @@ navigation, permissions, and history/security concepts.
 - Connected via SSH from wks01 using Windows' built-in OpenSSH client
   instead of a third-party tool like PuTTY.
 
-## Tech Terms Worth Digging Into
+## Useful Tech Terms
 
 **wheel group** — a special Unix/Linux group whose members are allowed to
 use `sudo` to run commands as root. It's the rough equivalent of the
